@@ -15,7 +15,7 @@
     "strict": true,
     "strictNullChecks": true,
     "noImplicitAny": true,
-    "declaration": true,
+    "declaration": false,
     "outDir": "./dist",
     "allowSyntheticDefaultImports": true,
     "esModuleInterop": true,
